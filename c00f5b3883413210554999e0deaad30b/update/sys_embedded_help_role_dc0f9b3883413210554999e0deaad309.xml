@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_237061_testnov_0.admin" name="x_237061_testnov_0.admin">540f9b3883413210554999e0deaad306</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-04 10:13:42</sys_created_on>
+        <sys_id>dc0f9b3883413210554999e0deaad309</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>540f9b3883413210554999e0deaad306</sys_name>
+        <sys_package display_value="testnov42024" source="x_237061_testnov_0">c00f5b3883413210554999e0deaad30b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="testnov42024">c00f5b3883413210554999e0deaad30b</sys_scope>
+        <sys_update_name>sys_embedded_help_role_dc0f9b3883413210554999e0deaad309</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-04 10:13:42</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
